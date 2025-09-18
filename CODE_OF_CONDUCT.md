@@ -1,5 +1,7 @@
 # Code of Conduct
-
+git add package-lock.json
+git commit -m "Update lock file to fix missing dependencies"
+git push
 `nvm`, as a member project of the OpenJS Foundation, uses [Contributor Covenant v2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/) as their code of conduct. The full text is included [below](#contributor-covenant-code-of-conduct) in English, and translations are available from the Contributor Covenant organisation:
 
 - [contributor-covenant.org/translations](https://www.contributor-covenant.org/translations)
